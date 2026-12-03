@@ -1,0 +1,16 @@
+name: CardCapture
+options:
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  CardCapture:
+    type: application
+    platform: iOS
+    sources: [CardCapture]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.cardcapture.local
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_NSCameraUsageDescription: Photograph trading cards
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
